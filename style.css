@@ -1,4 +1,4 @@
-*{box-sizing:border-box}body{margin:0;background:#102c34;color:#f6efdd;text-align:center;font-family:Georgia,serif}main{max-width:1280px;margin:auto;padding:25px 16px 20px}header p{margin:.55rem 0;color:#d9e0cf;font-size:1.05rem}p.edition{font:600 .83rem/1.4 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#edcb8f}h1{font-weight:normal;font-size:clamp(2.5rem,5vw,4.6rem);letter-spacing:-.055em;line-height:1;margin:.1em 0}.landscape{overflow:hidden;background:#102c34;margin:1rem auto 0;max-width:1100px;border-radius:18px}.art{width:100%;aspect-ratio:1200/780;background:url(lodge.webp) center/100% 100%;position:relative;container-type:inline-size}#doors{position:absolute;left:23.5%;right:23.5%;top:28%;height:59.5%;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);gap:3.7% 4%}.door{position:relative;justify-self:center;align-self:end;width:76%;height:96%;padding:0;border:3px solid #533e32;border-radius:44% 44% 1px 1px / 22% 22% 1px 1px;background:#efc88b;box-shadow:0 2px 0 2px #e3cbaa;perspective:450px;color:#fff0cb;cursor:pointer;font:normal clamp(16px,2.35cqw,30px) Georgia,serif}.leaf{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;background:repeating-linear-gradient(90deg,transparent 0 17%,#0002 17% 18%),var(--paint,#365958);border:2px solid #cfab78;transform-origin:left;transition:transform .3s}.door:nth-child(3n+1){--paint:#813e3c}.door:nth-child(3n){--paint:#495b68}.leaf:after{content:'';position:absolute;right:7%;top:65%;width:5px;height:5px;background:#ebc57b;border-radius:50%}.door.available .leaf{border-color:#ffdf82;box-shadow:0 0 7px #fbe2a7}.door.available:hover .leaf,.door.playing .leaf{transform:rotateY(-38deg)}.door:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:3px}#status{font:1rem/1.5 system-ui,sans-serif;margin:1rem auto;color:#e0d9c8}dialog{background:#173a3f;border:1px solid #bba171;border-radius:14px;color:#fff3d9;padding:0;width:min(650px,94vw)}dialog::backdrop{background:#091b21d9}.inner{padding:22px;position:relative}h2{font-weight:normal;font-size:2rem;margin:8px 0 18px}video{width:100%;aspect-ratio:16/9;background:#102b34;display:block;border-radius:6px}#close{position:absolute;right:10px;top:8px;border:0;color:inherit;background:transparent;font-size:30px;cursor:pointer;width:44px;height:44px}#error:empty{display:none}@media(max-width:680px){main{padding:20px 0}.landscape{border-radius:0}.art{width:170%;margin-left:-35%}#status{padding:0 12px}.door{border-width:2px;width:84%}}@media(prefers-reduced-motion:reduce){.leaf{transition:none}}
+*{box-sizing:border-box}body{margin:0;background:#102c34;color:#f6efdd;text-align:center;font-family:Georgia,serif}main{max-width:1280px;margin:auto;padding:25px 16px 20px}header p{margin:.55rem 0;color:#d9e0cf;font-size:1.05rem}p.edition{font:600 .83rem/1.4 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#edcb8f}h1{font-weight:normal;font-size:clamp(2.5rem,5vw,4.6rem);letter-spacing:-.055em;line-height:1;margin:.1em 0}.landscape{overflow:hidden;background:#102c34;margin:1rem auto 0;max-width:1100px;border-radius:18px}.art{width:100%;aspect-ratio:1200/780;background:url(lodge.webp) center/100% 100%;position:relative;container-type:inline-size}#doors{position:absolute;left:23.5%;right:23.5%;top:28%;height:59.5%;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);gap:3.7% 4%}.door{position:relative;justify-self:center;align-self:end;width:76%;height:96%;padding:0;border:clamp(1px,.24cqw,3px) solid #69321d;border-radius:44% 44% 10% 10% / 30% 30% 8% 8%;background:#602d1c;box-shadow:0 .16cqw 0 .18cqw #f8d4a6;perspective:450px;color:#fff8e9;cursor:pointer;font:bold clamp(16px,2.35cqw,30px) Georgia,serif}.leaf{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;background:linear-gradient(150deg,#fff2,transparent 53%,#0003),var(--paint,#23584f);border:clamp(1px,.24cqw,3px) solid #fff0da;text-shadow:0 1px 2px #271711;transform-origin:left;transition:transform .3s}.door:nth-child(3n+1){--paint:#8b293c}.door:nth-child(3n){--paint:#623653}.leaf:after{content:'';position:absolute;right:7%;top:65%;width:clamp(3px,.52cqw,6px);aspect-ratio:1;background:#ffc86a;border-radius:50%}.door.available .leaf{border-color:#ffd56f;box-shadow:0 0 .7cqw .16cqw #ffcf6f}.door.available:hover .leaf,.door.playing .leaf{transform:rotateY(-38deg)}.door:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:3px}#status{font:1rem/1.5 system-ui,sans-serif;margin:1rem auto;color:#e0d9c8}dialog{background:#173a3f;border:1px solid #bba171;border-radius:14px;color:#fff3d9;padding:0;width:min(650px,94vw)}dialog::backdrop{background:#091b21d9}.inner{padding:22px;position:relative}h2{font-weight:normal;font-size:2rem;margin:8px 0 18px}video{width:100%;aspect-ratio:16/9;background:#102b34;display:block;border-radius:6px}#close{position:absolute;right:10px;top:8px;border:0;color:inherit;background:transparent;font-size:30px;cursor:pointer;width:44px;height:44px}#error:empty{display:none}@media(max-width:680px){main{padding:20px 0}.landscape{border-radius:0}.art{width:140%;margin-left:-20%}#status{padding:0 12px}.door{border-width:2px;width:84%}}@media(prefers-reduced-motion:reduce){.leaf{transition:none}}
 
 #door-tip {
   position: fixed;
@@ -51,7 +51,6 @@
 .mailbox-body::after { content:''; position:absolute; top:42%; left:6%; width:18%; height:7%; background:#ffe3a3; border-radius:1em; }
 .mailbox-flag { position:absolute; right:22%; top:-23%; height:48%; width:5%; background:#244f42; }
 .mailbox-flag::before { content:''; position:absolute; top:0; left:0; width:1.5cqw; height:.85cqw; background:#178352; border:1px solid #255343; border-radius:0 20% 20% 0; }
-@media (max-width:680px) { .art { width:140%; margin-left:-20%; } }
 @media (prefers-reduced-motion:reduce) { .tree-light { animation:none; } }
 
 .snowfall {
@@ -87,3 +86,133 @@
 @media (prefers-reduced-motion: reduce) {
   .snowfall { display: none; }
 }
+
+/* The cookie facade shares the lodge's coordinates with the doors and trees. */
+.gingerbread {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  --icing: #fff4de;
+  --cookie: linear-gradient(150deg, #c47c46, #a25832 63%, #884226);
+  --peppermint: repeating-linear-gradient(125deg, var(--icing) 0 1.05cqw, #b52c48 1.05cqw 1.95cqw);
+}
+
+.cookie-wall {
+  position: absolute;
+  inset: 24.7% 21% 7.9%;
+  border: .54cqw solid #6e381f;
+  border-radius: 1.8cqw 1.8cqw .65cqw .65cqw;
+  background:
+    radial-gradient(circle, #63342055 0 .07cqw, transparent .13cqw) 0 0 / 1.15cqw 1.1cqw,
+    radial-gradient(circle, #ffdda54f 0 .08cqw, transparent .13cqw) .4cqw .55cqw / 1.45cqw 1.2cqw,
+    var(--cookie);
+  box-shadow: inset 0 0 0 .48cqw #f0c38d, inset 0 0 2cqw #64311b;
+}
+
+.cookie-chimney {
+  position: absolute;
+  left: 68.4%;
+  top: 7.5%;
+  width: 2.8%;
+  height: 10%;
+  border-radius: .45cqw;
+  border-top: .72cqw solid var(--icing);
+  background: repeating-linear-gradient(0deg, #783c28 0 .18cqw, #a3553b .18cqw 1.35cqw);
+}
+
+.cookie-roof {
+  position: absolute;
+  inset: 14.7% 19% 73.4%;
+  clip-path: polygon(18% 0, 82% 0, 100% 100%, 0 100%);
+  background:
+    radial-gradient(ellipse at 50% 0, transparent 63%, #eeb788 65% 71%, transparent 74%) 0 0 / 3.5cqw 1.8cqw,
+    linear-gradient(#8b4731, #633120);
+}
+
+.cookie-gable {
+  position: absolute;
+  top: 10.5%;
+  width: 15%;
+  height: 14.1%;
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  padding-bottom: 1.05cqw;
+}
+
+.cookie-gable::before,
+.cookie-gable::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  background: var(--icing);
+}
+
+.cookie-gable::after {
+  inset: .95cqw 1.2cqw 0;
+  background: var(--cookie);
+}
+
+.cookie-gable-left { left: 20.6%; }
+.cookie-gable-right { right: 20.4%; }
+.cookie-gable-center { left: 37.5%; top: 3.4%; width: 25%; height: 21.2%; padding-bottom: 1.6cqw; }
+
+.peppermint {
+  z-index: 1;
+  width: 28%;
+  aspect-ratio: 1;
+  border: .4cqw solid var(--icing);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 26%, #fff9, transparent 40%),
+    repeating-conic-gradient(from 12deg, #bb2a48 0deg 40deg, #ffead4 40deg 72deg);
+  box-shadow: 0 .23cqw .34cqw #61321f, inset 0 0 .35cqw #6f231d5c;
+}
+
+.cookie-eaves {
+  position: absolute;
+  inset: 24% 19.4% auto;
+  height: 4%;
+  background:
+    radial-gradient(circle at 50% 0, var(--icing) 64%, transparent 70%) 0 100% / 2.65cqw 44% repeat-x,
+    linear-gradient(var(--icing), #efcda8) top / 100% 58% no-repeat;
+  filter: drop-shadow(0 .24cqw .12cqw #71382099);
+}
+
+.candy-pillar {
+  position: absolute;
+  top: 28%;
+  bottom: 10%;
+  width: 1.65%;
+  border-radius: .9cqw;
+  background: var(--peppermint);
+  box-shadow: inset -.36cqw 0 .34cqw #72132b55, .19cqw .12cqw .24cqw #602c1d99;
+}
+.candy-pillar-left { left: 21.7%; }
+.candy-pillar-right { right: 21.7%; }
+
+.gumdrops {
+  position: absolute;
+  inset: auto 20.8% 8% 20.8%;
+  height: 3.8%;
+  display: flex;
+  justify-content: space-around;
+  align-items: end;
+  border-bottom: .65cqw solid var(--icing);
+  border-radius: .55cqw;
+}
+
+.gumdrops i {
+  width: 3.7%;
+  height: 91%;
+  border-radius: 48% 48% 21% 21% / 65% 65% 22% 22%;
+  background:
+    radial-gradient(circle at .16cqw .14cqw, #fff8 0 .065cqw, transparent .11cqw) 0 0 / .42cqw .37cqw,
+    linear-gradient(#fff6, transparent 50%, #42102465), var(--candy, #d43859);
+  box-shadow: 0 .12cqw .24cqw #65351f88;
+}
+
+.gumdrops i:nth-child(4n+2) { --candy: #25a576; height: 77%; }
+.gumdrops i:nth-child(4n+3) { --candy: #dd9220; height: 100%; }
+.gumdrops i:nth-child(4n) { --candy: #7f63b3; height: 83%; }

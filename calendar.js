@@ -1,5 +1,5 @@
 // Change this year for each new December calendar.
-const year = 2026;
+const year = 2025;
 document.querySelector('#calendar-edition').textContent = 'December ' + year;
 const doors = document.querySelector('#doors');
 const statusLine = document.querySelector('#status');

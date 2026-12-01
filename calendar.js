@@ -5,7 +5,6 @@ const doors = document.querySelector('#doors');
 const statusLine = document.querySelector('#status');
 const dialog = document.querySelector('dialog');
 const scene = dialog.querySelector('#scene');
-const sourceLink = dialog.querySelector('#giphy-link');
 const gifByDoor = {
   1: 'WmkqburJqXziM',
   2: 'PcKgXgisPwieA',
@@ -92,7 +91,7 @@ function refresh() {
     button.setAttribute('aria-label', open ? 'Open December ' + day + ' GIF' : 'Door ' + day + ', opens December ' + day);
 
   }
-  statusLine.textContent = available ? available + ' of 25 doors unlocked. Choose a gold-lit door.' : 'The first door opens December 1.';
+  statusLine.textContent = available ? available + ' of 25 doors unlocked.' : 'The first door opens December 1.';
 }
 
 for (let day = 1; day <= 25; day++) {
@@ -124,7 +123,6 @@ for (let day = 1; day <= 25; day++) {
     error.textContent = '';
     const gifId = gifByDoor[day];
     scene.alt = 'Christmas GIF for December ' + day;
-    sourceLink.href = 'https://giphy.com/gifs/' + gifId;
     scene.src = 'https://media.giphy.com/media/' + gifId + '/giphy.gif';
     dialog.showModal();
   });
@@ -134,7 +132,7 @@ document.addEventListener('pointerdown', event => { if (!tipDoor?.contains(event
 window.addEventListener('scroll', positionTip, { passive: true });
 window.addEventListener('resize', positionTip);
 scene.addEventListener('error', () => {
-  if (dialog.open) error.textContent = 'This scene could not load. Use the GIPHY link below to view it.';
+  if (dialog.open) error.textContent = 'This scene could not load. Try reopening the door.';
 });
 document.querySelector('#close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
